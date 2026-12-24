@@ -1,0 +1,13 @@
+# Dani's crawl rules.
+# Hint: check the note folder.
+
+User-agent: *
+Allow: /note/
+Allow: /archive/
+Allow: /logs/
+Allow: /public/
+Disallow: /private/
+Disallow: /backup/
+Disallow: /admin/
+Disallow: /old_records/
+Disallow: /flights/
