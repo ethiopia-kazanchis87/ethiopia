@@ -1,0 +1,5 @@
+Day 41.
+Compared the three NEXUS websites again. Same footer, same fonts, different owners.
+Someone reuses the same template on purpose.
+
+TmljZSB0cnkuIFRoaXMgaXMgbm90IHRoZSBmbGFnLCBrZWVwIGxvb2tpbmcu
